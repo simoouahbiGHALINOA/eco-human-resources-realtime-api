@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 Project and live website
+## 🌿 🧭 📡 🔌 🧰 🥗 🦊 Human Resources Realtime Api
 
-**Human Resources Realtime Api** - Strict TypeScript realtime API for bounded employee, leave and staffing observations.
+**About:** Strict TypeScript realtime API for bounded employee, leave and staffing observations.
 
 🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-human-resources-realtime-api/](https://simoouahbighalinoa.github.io/eco-human-resources-realtime-api/)
 
-🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
 ✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
